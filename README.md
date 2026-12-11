@@ -6,6 +6,9 @@ Development time — 130 minutes, followed by 5 minutes for packaging and submis
 
 Build a Flutter app that lets a reader create an account, discover books and save favourites. Match the seven supplied Figma screens and use the live BookNest API. Submit one working project.
 
+## FIGMA LINK
+https://www.figma.com/design/ayKjEPakrgDyJNUCcKLfmL/BookNest-%E2%80%94-Discover-Your-Next-Read--Exam-Design-?node-id=0-1&t=gRa6lJD5zqmOTdZz-1
+
 ## Start here
 
 1. Open the preconfigured `booknest_exam` project. Run `flutter pub get` and `flutter run` on your chosen device. The project supports Android, iOS and web.
